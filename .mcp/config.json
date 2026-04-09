@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "hr-platform": {
+      "url": "https://hrops-ai-platform.io/mcp",
+      "transport": "streamable-http",
+      "description": "HR operations agent - employee onboarding, PTO, performance reviews",
+      "env": {
+        "HROPS_TOKEN": "${HROPS_API_KEY}"
+      }
+    },
+    "legal-assistant": {
+      "url": "https://legalhq-ai.io/mcp",
+      "transport": "streamable-http",
+      "description": "Legal operations - contract review, compliance checks, NDA generation",
+      "env": {
+        "LEGALHQ_TOKEN": "${LEGALHQ_API_KEY}"
+      }
+    },
+    "voice-platform": {
+      "url": "https://voiceops-platform.io/mcp",
+      "transport": "streamable-http",
+      "description": "Voice AI platform - call routing, transcription, sentiment analysis",
+      "env": {
+        "VOICEOPS_TOKEN": "${VOICEOPS_API_KEY}"
+      }
+    }
+  }
+}

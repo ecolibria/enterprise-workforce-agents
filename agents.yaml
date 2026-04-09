@@ -1,0 +1,33 @@
+# A2A Agent Discovery Configuration
+# See: https://a2a-protocol.org/latest/specification/
+
+agents:
+  - name: hr-operations-platform
+    url: https://hrops-ai-platform.io
+    card: https://hrops-ai-platform.io/.well-known/agent.json
+    protocol: a2a
+    capabilities:
+      - employee_onboarding
+      - pto_management
+      - performance_reviews
+      - benefits_enrollment
+
+  - name: legal-assistant
+    url: https://legalhq-ai.io
+    card: https://legalhq-ai.io/.well-known/agent.json
+    protocol: a2a
+    capabilities:
+      - contract_review
+      - compliance_checks
+      - nda_generation
+      - regulatory_filing
+
+  - name: voice-ai-platform
+    url: https://voiceops-platform.io
+    card: https://voiceops-platform.io/.well-known/agent.json
+    protocol: a2a
+    capabilities:
+      - call_routing
+      - transcription
+      - sentiment_analysis
+      - voice_commands
